@@ -19,7 +19,6 @@ code/ R scripts
 
 data/ Example data or processed data
 
-results/ Output figures and tables
 
 ## Requirements
 
