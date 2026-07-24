@@ -17,8 +17,6 @@ microbiota and circulating metabolites"
 
 code/ R scripts
 
-data/ Example data or processed data
-
 
 ## Requirements
 
@@ -27,13 +25,12 @@ R = 4.3
 Packages
 
 ComplexHeatmap circlize survival tidyverse vegan Maaslin3 mediation ...
-Detailed packages information are provided in each R scripts. \## Data
-availability
+Detailed packages information are provided in each R scripts.
+## Data availability
 
 Original participant-level data cannot be publicly released because of
 ethical restrictions.
 
-Example datasets are provided.
 
 ## Contact
 
